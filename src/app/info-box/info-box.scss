@@ -1,0 +1,41 @@
+.header-section {
+  padding-right: 0;
+  padding-left: 0;
+}
+
+.recommendations {
+  margin-top: 1.5rem;
+  padding: 1rem 1.2rem;
+  border: 2px dashed #8b5cf6;
+  border-radius: 1rem;
+  background: rgba(167, 139, 250, 0.08);
+}
+
+.recommendations h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.15rem;
+}
+
+.recommendations p {
+  margin: 0 0 1rem;
+  color: #4b5563;
+}
+
+.recommendation-item {
+  margin-bottom: 1rem;
+}
+
+.recommendation-item:last-child {
+  margin-bottom: 0;
+}
+
+.recommendation-item h3 {
+  margin: 0;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.recommendation-item p {
+  margin: 0.25rem 0 0;
+  color: #374151;
+}

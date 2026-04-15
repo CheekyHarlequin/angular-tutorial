@@ -1,0 +1,37 @@
+<div class="header-section">
+    <h1>
+        <span>🐒</span> Welcome to the Silly Info Box!
+    </h1>
+    
+    <p>If this box could talk, it would probably tell a joke about HTML tags.</p>
+    
+    <button (click)="hidden=!hidden">
+        Toggle Rainbow Mode 🌈
+    </button>
+    <p [hidden]="hidden">{{text}}</p>
+
+    <section class="recommendations">
+        <h2>Harlekin's recommendations</h2>
+        <p>These are the books I recommend for studying!</p>
+
+        <div class="recommendation-item">
+            <h3>Questionable Book</h3>
+            <p>You should question this book.</p>
+        </div>
+
+        <div class="recommendation-item">
+            <h3>Astounding Book</h3>
+            <p>Self explanatory.</p>
+        </div>
+
+        <div class="recommendation-item">
+            <h3>Seven Reasons why HTML sucks</h3>
+            <p>From the same author as the previous two books, so you know it's good.</p>
+        </div>
+
+        <div class="recommendation-item">
+            <h3>The Ultimate Guide to HTML</h3>
+            <p>This book is so good, it doesn't even have a subtitle. Oh wait, it does.</p>
+        </div>
+    </section>
+</div>
